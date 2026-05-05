@@ -19,7 +19,7 @@ public final class ExpirationRegulation implements Regulation {
             return new Inspection.Approved();
         }
 
-        return new Inspection.Denied(expiredDocs.get(0) + " expired.");
+        return new Inspection.Denied(expiredDocs.get(0).getValue() + " expired.");
     }
 
     @Override
